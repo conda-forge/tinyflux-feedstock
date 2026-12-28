@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tinyflux
-  version: "1.3.1"
+  version: "1.3.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/tinyflux-${{ version }}.tar.gz
-  sha256: 3fc1ddbbeedd9a93b3207197525c5b34c1f0d65285ce3fadbe5a2863a6bd8fa0
+  sha256: 3de7eb8cf68f6a8370cccfcc4fd82478f2b325861c59a8bb3a89bf443b6236e1
 
 build:
   number: 0
